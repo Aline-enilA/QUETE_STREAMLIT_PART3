@@ -1,0 +1,4 @@
+usernames,name,password,email,failed_login_attemps,logged_in,role
+root,root,rootMDP,"root@email,com",,,administrateur
+utilisateur,utilisateur,utilisateurMDP,"utilisateur@email,com",,,utilisateur
+aline,aline,alineMDP,"aline@email,com",,,administrateur
